@@ -34,7 +34,7 @@ I enjoy turning ideas into practical projects and improving my programming skill
 
 - Portfolio: https://adityapandeyjnv96-svg.github.io/AboutMe/
 - GitHub: https://github.com/adityapandeyjnv96-svg
-
+- Instagram: https://www.instagram.com/aditya.pandey.dev/
 ---
 
 Learn • Build • Experiment • Grow
